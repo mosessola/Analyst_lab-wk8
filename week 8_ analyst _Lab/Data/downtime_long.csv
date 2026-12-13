@@ -1,0 +1,62 @@
+Batch,Factor,Downtime (min),Downtime Factor,Date,Product,Operator,Flavor,Size,Operator-Related
+422111,2,60.0,Batch change,2024-08-29,OR-600,Mac,Orange,600 ml,Yes
+422111,7,15.0,Machine failure,2024-08-29,OR-600,Mac,Orange,600 ml,No
+422112,2,20.0,Batch change,2024-08-29,LE-600,Mac,Lemon lime,600 ml,Yes
+422112,8,20.0,Batch coding error,2024-08-29,LE-600,Mac,Lemon lime,600 ml,Yes
+422113,2,50.0,Batch change,2024-08-29,LE-600,Mac,Lemon lime,600 ml,Yes
+422114,4,25.0,Inventory shortage,2024-08-29,LE-600,Mac,Lemon lime,600 ml,No
+422114,6,15.0,Machine adjustment,2024-08-29,LE-600,Mac,Lemon lime,600 ml,Yes
+422115,10,24.0,Calibration error,2024-08-29,LE-600,Charlie,Lemon lime,600 ml,Yes
+422117,2,10.0,Batch change,2024-08-29,LE-600,Charlie,Lemon lime,600 ml,Yes
+422117,6,5.0,Machine adjustment,2024-08-29,LE-600,Charlie,Lemon lime,600 ml,Yes
+422118,6,14.0,Machine adjustment,2024-08-30,CO-600,Dee,Cola,600 ml,Yes
+422118,7,16.0,Machine failure,2024-08-30,CO-600,Dee,Cola,600 ml,No
+422118,11,10.0,Label switch,2024-08-30,CO-600,Dee,Cola,600 ml,Yes
+422118,12,20.0,Other,2024-08-30,CO-600,Dee,Cola,600 ml,No
+422119,4,25.0,Inventory shortage,2024-08-30,CO-600,Dee,Cola,600 ml,No
+422120,4,20.0,Inventory shortage,2024-08-30,CO-600,Dee,Cola,600 ml,No
+422120,5,15.0,Product spill,2024-08-30,CO-600,Dee,Cola,600 ml,Yes
+422120,9,17.0,Conveyor belt jam,2024-08-30,CO-600,Dee,Cola,600 ml,No
+422121,7,15.0,Machine failure,2024-08-30,CO-600,Dennis,Cola,600 ml,No
+422122,7,25.0,Machine failure,2024-08-30,CO-600,Dennis,Cola,600 ml,No
+422123,4,43.0,Inventory shortage,2024-08-30,CO-600,Dennis,Cola,600 ml,No
+422123,7,30.0,Machine failure,2024-08-30,CO-600,Dennis,Cola,600 ml,No
+422124,5,20.0,Product spill,2024-08-30,CO-600,Dennis,Cola,600 ml,Yes
+422124,6,20.0,Machine adjustment,2024-08-30,CO-600,Dennis,Cola,600 ml,Yes
+422125,11,10.0,Label switch,2024-08-30,CO-600,Charlie,Cola,600 ml,Yes
+422125,12,10.0,Other,2024-08-30,CO-600,Charlie,Cola,600 ml,No
+422126,8,44.0,Batch coding error,2024-08-30,CO-600,Charlie,Cola,600 ml,Yes
+422127,6,23.0,Machine adjustment,2024-08-30,CO-600,Charlie,Cola,600 ml,Yes
+422128,5,22.0,Product spill,2024-08-30,CO-600,Charlie,Cola,600 ml,Yes
+422128,7,30.0,Machine failure,2024-08-30,CO-600,Charlie,Cola,600 ml,No
+422129,12,15.0,Other,2024-08-30,CO-600,Charlie,Cola,600 ml,No
+422130,2,20.0,Batch change,2024-08-31,CO-600,Dee,Cola,600 ml,Yes
+422131,4,20.0,Inventory shortage,2024-08-31,CO-600,Dee,Cola,600 ml,No
+422131,10,10.0,Calibration error,2024-08-31,CO-600,Dee,Cola,600 ml,Yes
+422133,7,20.0,Machine failure,2024-08-31,DC-600,Dee,Diet Cola,600 ml,No
+422134,7,30.0,Machine failure,2024-08-31,DC-600,Mac,Diet Cola,600 ml,No
+422134,8,20.0,Batch coding error,2024-08-31,DC-600,Mac,Diet Cola,600 ml,Yes
+422135,4,30.0,Inventory shortage,2024-08-31,DC-600,Mac,Diet Cola,600 ml,No
+422135,12,15.0,Other,2024-08-31,DC-600,Mac,Diet Cola,600 ml,No
+422137,8,30.0,Batch coding error,2024-09-02,RB-600,Dee,Root Beer,600 ml,Yes
+422137,10,15.0,Calibration error,2024-09-02,RB-600,Dee,Root Beer,600 ml,Yes
+422138,3,20.0,Labeling error,2024-09-02,RB-600,Dee,Root Beer,600 ml,No
+422139,4,20.0,Inventory shortage,2024-09-02,RB-600,Dee,Root Beer,600 ml,No
+422139,6,15.0,Machine adjustment,2024-09-02,RB-600,Dee,Root Beer,600 ml,Yes
+422140,6,50.0,Machine adjustment,2024-09-02,RB-600,Dee,Root Beer,600 ml,Yes
+422140,11,13.0,Label switch,2024-09-02,RB-600,Dee,Root Beer,600 ml,Yes
+422141,12,7.0,Other,2024-09-02,RB-600,Dennis,Root Beer,600 ml,No
+422142,6,30.0,Machine adjustment,2024-09-02,RB-600,Dennis,Root Beer,600 ml,Yes
+422143,6,40.0,Machine adjustment,2024-09-02,RB-600,Dennis,Root Beer,600 ml,Yes
+422143,7,18.0,Machine failure,2024-09-02,RB-600,Dennis,Root Beer,600 ml,No
+422144,6,30.0,Machine adjustment,2024-09-02,CO-2L,Dennis,Cola,2 L,Yes
+422144,8,24.0,Batch coding error,2024-09-02,CO-2L,Dennis,Cola,2 L,Yes
+422145,3,22.0,Labeling error,2024-09-02,CO-2L,Charlie,Cola,2 L,No
+422146,6,30.0,Machine adjustment,2024-09-02,CO-2L,Charlie,Cola,2 L,Yes
+422146,7,25.0,Machine failure,2024-09-02,CO-2L,Charlie,Cola,2 L,No
+422146,12,7.0,Other,2024-09-02,CO-2L,Charlie,Cola,2 L,No
+422147,4,17.0,Inventory shortage,2024-09-02,CO-2L,Charlie,Cola,2 L,No
+422147,6,60.0,Machine adjustment,2024-09-02,CO-2L,Charlie,Cola,2 L,Yes
+422147,7,30.0,Machine failure,2024-09-02,CO-2L,Charlie,Cola,2 L,No
+422148,4,25.0,Inventory shortage,2024-09-03,CO-2L,Mac,Cola,2 L,No
+422148,8,7.0,Batch coding error,2024-09-03,CO-2L,Mac,Cola,2 L,Yes
